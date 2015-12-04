@@ -1,3 +1,3 @@
 # Aligner
 
-Tools for parallelizable alignment of large serial section data sets.
+Tools for parallelized alignment of large serial section data sets.
